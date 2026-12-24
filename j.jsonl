@@ -1,0 +1,84 @@
+{"level": 3, "seed": "m6", "lang": "ja", "ans": 1029, "got": 1029, "ok": true, "err": "", "text": "ANSWER: 1029", "out": 11, "inp": 980, "sec": 3.7, "models": ["claude-opus-5-6"]}
+{"level": 5, "seed": "m1", "lang": "ja", "ans": 1151, "got": 1151, "ok": true, "err": "", "text": "ANSWER: 1151", "out": 11, "inp": 1073, "sec": 3.8, "models": ["claude-opus-5-6"]}
+{"level": 4, "seed": "m11", "lang": "ja", "ans": 1041, "got": 1041, "ok": true, "err": "", "text": "ANSWER: 1041", "out": 11, "inp": 965, "sec": 3.8, "models": ["claude-opus-5-6"]}
+{"level": 3, "seed": "m12", "lang": "jk", "ans": 1469, "got": 1459, "ok": false, "err": "", "text": "ANSWER: 1459", "out": 11, "inp": 865, "sec": 3.9, "models": ["claude-opus-5-6"]}
+{"level": 5, "seed": "m5", "lang": "ja", "ans": 596, "got": 648, "ok": false, "err": "", "text": "ANSWER: 648", "out": 10, "inp": 1046, "sec": 3.9, "models": ["claude-opus-5-6"]}
+{"level": 4, "seed": "m12", "lang": "ja", "ans": 1114, "got": 1116, "ok": false, "err": "", "text": "ANSWER: 1116", "out": 11, "inp": 972, "sec": 4.0, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}
+{"level": 3, "seed": "m3", "lang": "jk", "ans": 1401, "got": 1401, "ok": true, "err": "", "text": "ANSWER: 1401", "out": 98, "inp": 859, "sec": 4.1, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}
+{"level": 4, "seed": "m1", "lang": "ja", "ans": 1180, "got": 1259, "ok": false, "err": "", "text": "ANSWER: 1259", "out": 11, "inp": 993, "sec": 4.2, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}
+{"level": 4, "seed": "m3", "lang": "jk", "ans": 1823, "got": 1829, "ok": false, "err": "", "text": "ANSWER: 1829", "out": 11, "inp": 892, "sec": 4.3, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}
+{"level": 4, "seed": "m4", "lang": "jk", "ans": 1587, "got": 1509, "ok": false, "err": "", "text": "ANSWER: 1509", "out": 11, "inp": 892, "sec": 4.5, "models": ["claude-opus-5-6"]}
+{"level": 3, "seed": "m1", "lang": "jk", "ans": 442, "got": 798, "ok": false, "err": "", "text": "ANSWER: 798", "out": 10, "inp": 865, "sec": 4.5, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}
+{"level": 5, "seed": "m3", "lang": "ja", "ans": 1430, "got": 1311, "ok": false, "err": "", "text": "ANSWER: 1311", "out": 11, "inp": 1103, "sec": 4.6, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}
+{"level": 3, "seed": "m2", "lang": "jk", "ans": 981, "got": 981, "ok": true, "err": "", "text": "ANSWER: 981", "out": 100, "inp": 872, "sec": 4.8, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}
+{"level": 4, "seed": "m5", "lang": "ja", "ans": 975, "got": 1012, "ok": false, "err": "", "text": "ANSWER: 1012", "out": 11, "inp": 994, "sec": 5.5, "models": ["claude-opus-5-6"]}
+{"level": 3, "seed": "m9", "lang": "ja", "ans": 954, "got": 954, "ok": true, "err": "", "text": "ANSWER: 954", "out": 10, "inp": 921, "sec": 3.5, "models": ["claude-opus-5-6"]}
+{"level": 5, "seed": "m7", "lang": "ja", "ans": 1298, "got": 1218, "ok": false, "err": "", "text": "ANSWER: 1218", "out": 11, "inp": 1062, "sec": 3.6, "models": ["claude-opus-5-6"]}
+{"level": 3, "seed": "m9", "lang": "jk", "ans": 954, "got": 1015, "ok": false, "err": "", "text": "ANSWER: 1015", "out": 11, "inp": 848, "sec": 3.8, "models": ["claude-opus-5-6"]}
+{"level": 3, "seed": "m1", "lang": "ja", "ans": 442, "got": 535, "ok": false, "err": "", "text": "ANSWER: 535", "out": 10, "inp": 957, "sec": 3.9, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}
+{"level": 4, "seed": "m6", "lang": "jk", "ans": 1276, "got": 1276, "ok": true, "err": "", "text": "ANSWER: 1276", "out": 11, "inp": 904, "sec": 3.7, "models": ["claude-opus-5-6"]}
+{"level": 4, "seed": "m10", "lang": "ja", "ans": 1407, "got": 1443, "ok": false, "err": "", "text": "ANSWER: 1443", "out": 11, "inp": 967, "sec": 4.2, "models": ["claude-opus-5-6"]}
+{"level": 3, "seed": "m8", "lang": "ja", "ans": 1050, "got": 1052, "ok": false, "err": "", "text": "ANSWER: 1052", "out": 11, "inp": 935, "sec": 3.7, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}
+{"level": 5, "seed": "m8", "lang": "ja", "ans": 1531, "got": 1531, "ok": true, "err": "", "text": "ANSWER: 1531", "out": 109, "inp": 1095, "sec": 4.5, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}
+{"level": 4, "seed": "m1", "lang": "jk", "ans": 1180, "got": 1311, "ok": false, "err": "", "text": "ANSWER: 1311", "out": 11, "inp": 891, "sec": 3.9, "models": ["claude-opus-5-6"]}
+{"level": 4, "seed": "m13", "lang": "jk", "ans": 800, "got": 1133, "ok": false, "err": "", "text": "ANSWER: 1133", "out": 11, "inp": 915, "sec": 3.7, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}
+{"level": 3, "seed": "m4", "lang": "jk", "ans": 1316, "got": 1540, "ok": false, "err": "", "text": "ANSWER: 1540", "out": 11, "inp": 836, "sec": 4.2, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}
+{"level": 3, "seed": "m5", "lang": "ja", "ans": 1026, "got": 1026, "ok": true, "err": "", "text": "ANSWER: 1026", "out": 11, "inp": 907, "sec": 4.4, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}
+{"level": 5, "seed": "m7", "lang": "jk", "ans": 1298, "got": 1356, "ok": false, "err": "", "text": "ANSWER: 1356", "out": 11, "inp": 932, "sec": 4.1, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}
+{"level": 3, "seed": "m7", "lang": "ja", "ans": 1308, "got": 1302, "ok": false, "err": "", "text": "ANSWER: 1302", "out": 11, "inp": 986, "sec": 3.8, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}
+{"level": 3, "seed": "m7", "lang": "jk", "ans": 1308, "got": 1318, "ok": false, "err": "", "text": "ANSWER: 1318", "out": 11, "inp": 883, "sec": 3.5, "models": ["claude-opus-5-6"]}
+{"level": 5, "seed": "m6", "lang": "jk", "ans": 969, "got": 1012, "ok": false, "err": "", "text": "ANSWER: 1012", "out": 11, "inp": 949, "sec": 4.0, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}
+{"level": 3, "seed": "m11", "lang": "ja", "ans": 1231, "got": 1240, "ok": false, "err": "", "text": "ANSWER: 1240", "out": 11, "inp": 922, "sec": 3.5, "models": ["claude-opus-5-6"]}
+{"level": 5, "seed": "m5", "lang": "jk", "ans": 596, "got": 789, "ok": false, "err": "", "text": "ANSWER: 789", "out": 10, "inp": 925, "sec": 3.4, "models": ["claude-opus-5-6"]}
+{"level": 5, "seed": "m12", "lang": "jk", "ans": 1588, "got": 1690, "ok": false, "err": "", "text": "ANSWER: 1690", "out": 11, "inp": 913, "sec": 6.5, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}
+{"level": 5, "seed": "m2", "lang": "ja", "ans": 980, "got": 1008, "ok": false, "err": "", "text": "ANSWER: 1008", "out": 11, "inp": 988, "sec": 3.8, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}
+{"level": 4, "seed": "m4", "lang": "ja", "ans": 1587, "got": 1587, "ok": true, "err": "", "text": "ANSWER: 1587", "out": 11, "inp": 994, "sec": 3.7, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}
+{"level": 5, "seed": "m9", "lang": "ja", "ans": 906, "got": 906, "ok": true, "err": "", "text": "ANSWER: 906", "out": 128, "inp": 1112, "sec": 4.7, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}
+{"level": 5, "seed": "m2", "lang": "jk", "ans": 980, "got": 1000, "ok": false, "err": "", "text": "ANSWER: 1000", "out": 11, "inp": 889, "sec": 3.8, "models": ["claude-opus-5-6"]}
+{"level": 4, "seed": "m7", "lang": "ja", "ans": 1038, "got": 1036, "ok": false, "err": "", "text": "ANSWER: 1036", "out": 11, "inp": 994, "sec": 4.1, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}
+{"level": 3, "seed": "m11", "lang": "jk", "ans": 1231, "got": 1229, "ok": false, "err": "", "text": "ANSWER: 1229", "out": 11, "inp": 849, "sec": 3.8, "models": ["claude-opus-5-6"]}
+{"level": 4, "seed": "m8", "lang": "jk", "ans": 1287, "got": 1204, "ok": false, "err": "", "text": "ANSWER: 1204", "out": 11, "inp": 892, "sec": 4.3, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}
+{"level": 4, "seed": "m7", "lang": "jk", "ans": 1038, "got": 1038, "ok": true, "err": "", "text": "ANSWER: 1038", "out": 11, "inp": 892, "sec": 5.4, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}
+{"level": 3, "seed": "m5", "lang": "jk", "ans": 1026, "got": 1026, "ok": true, "err": "", "text": "ANSWER: 1026", "out": 11, "inp": 836, "sec": 3.8, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}
+{"level": 4, "seed": "m11", "lang": "jk", "ans": 1041, "got": 1041, "ok": true, "err": "", "text": "ANSWER: 1041", "out": 11, "inp": 874, "sec": 3.7, "models": ["claude-opus-5-6"]}
+{"level": 3, "seed": "m13", "lang": "ja", "ans": 1039, "got": 1039, "ok": true, "err": "", "text": "ANSWER: 1039", "out": 11, "inp": 906, "sec": 3.4, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}
+{"level": 4, "seed": "m2", "lang": "ja", "ans": 1385, "got": 1380, "ok": false, "err": "", "text": "ANSWER: 1380", "out": 11, "inp": 1001, "sec": 3.7, "models": ["claude-opus-5-6"]}
+{"level": 3, "seed": "m10", "lang": "jk", "ans": 852, "got": 852, "ok": true, "err": "", "text": "ANSWER: 852", "out": 10, "inp": 866, "sec": 3.5, "models": ["claude-opus-5-6"]}
+{"level": 3, "seed": "m0", "lang": "ja", "ans": 1084, "got": 1084, "ok": true, "err": "", "text": "ANSWER: 1084", "out": 11, "inp": 921, "sec": 4.8, "models": ["claude-opus-5-6"]}
+{"level": 5, "seed": "m6", "lang": "ja", "ans": 969, "got": 928, "ok": false, "err": "", "text": "ANSWER: 928", "out": 10, "inp": 1090, "sec": 4.6, "models": ["claude-opus-5-6"]}
+{"level": 3, "seed": "m8", "lang": "jk", "ans": 1050, "got": 1050, "ok": true, "err": "", "text": "ANSWER: 1050", "out": 11, "inp": 853, "sec": 4.0, "models": ["claude-opus-5-6"]}
+{"level": 5, "seed": "m4", "lang": "ja", "ans": 720, "got": 847, "ok": false, "err": "", "text": "ANSWER: 847", "out": 10, "inp": 1046, "sec": 4.7, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}
+{"level": 3, "seed": "m6", "lang": "jk", "ans": 1029, "got": 1029, "ok": true, "err": "", "text": "ANSWER: 1029", "out": 11, "inp": 878, "sec": 4.9, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}
+{"level": 4, "seed": "m10", "lang": "jk", "ans": 1407, "got": 1407, "ok": true, "err": "", "text": "ANSWER: 1407", "out": 85, "inp": 876, "sec": 4.9, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}
+{"level": 5, "seed": "m11", "lang": "ja", "ans": 1351, "got": 1351, "ok": true, "err": "", "text": "ANSWER: 1351", "out": 126, "inp": 1032, "sec": 4.7, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}
+{"level": 5, "seed": "m4", "lang": "jk", "ans": 720, "got": 773, "ok": false, "err": "", "text": "ANSWER: 773", "out": 10, "inp": 925, "sec": 6.0, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}
+{"level": 5, "seed": "m10", "lang": "ja", "ans": 1553, "got": 1572, "ok": false, "err": "", "text": "ANSWER: 1572", "out": 11, "inp": 1073, "sec": 6.4, "models": ["claude-opus-5-6"]}
+{"level": 3, "seed": "m12", "lang": "ja", "ans": 1469, "got": 1455, "ok": false, "err": "", "text": "ANSWER: 1455", "out": 11, "inp": 957, "sec": 3.8, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}
+{"level": 4, "seed": "m0", "lang": "jk", "ans": 1510, "got": 1727, "ok": false, "err": "", "text": "ANSWER: 1727", "out": 11, "inp": 921, "sec": 4.0, "models": ["claude-opus-5-6"]}
+{"level": 4, "seed": "m2", "lang": "jk", "ans": 1385, "got": 1385, "ok": true, "err": "", "text": "ANSWER: 1385", "out": 130, "inp": 898, "sec": 4.3, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}
+{"level": 4, "seed": "m0", "lang": "ja", "ans": 1510, "got": 1575, "ok": false, "err": "", "text": "ANSWER: 1575", "out": 11, "inp": 1044, "sec": 4.2, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}
+{"level": 4, "seed": "m9", "lang": "ja", "ans": 1135, "got": 1179, "ok": false, "err": "", "text": "ANSWER: 1179", "out": 11, "inp": 1066, "sec": 4.6, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}
+{"level": 5, "seed": "m0", "lang": "ja", "ans": 758, "got": 717, "ok": false, "err": "", "text": "ANSWER: 717", "out": 10, "inp": 980, "sec": 4.4, "models": ["claude-opus-5-6"]}
+{"level": 5, "seed": "m8", "lang": "jk", "ans": 1531, "got": 1291, "ok": false, "err": "", "text": "ANSWER: 1291", "out": 11, "inp": 953, "sec": 3.8, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}
+{"level": 4, "seed": "m3", "lang": "ja", "ans": 1823, "got": 1821, "ok": false, "err": "", "text": "ANSWER: 1821", "out": 11, "inp": 994, "sec": 3.7, "models": ["claude-opus-5-6"]}
+{"level": 4, "seed": "m5", "lang": "jk", "ans": 975, "got": 975, "ok": true, "err": "", "text": "ANSWER: 975", "out": 105, "inp": 892, "sec": 4.8, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}
+{"level": 3, "seed": "m0", "lang": "jk", "ans": 1084, "got": 1084, "ok": true, "err": "", "text": "ANSWER: 1084", "out": 119, "inp": 848, "sec": 4.7, "models": ["claude-opus-5-6"]}
+{"level": 4, "seed": "m8", "lang": "ja", "ans": 1287, "got": 1354, "ok": false, "err": "", "text": "ANSWER: 1354", "out": 11, "inp": 994, "sec": 4.1, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}
+{"level": 5, "seed": "m13", "lang": "ja", "ans": 1368, "got": 1368, "ok": true, "err": "", "text": "ANSWER: 1368", "out": 112, "inp": 1031, "sec": 4.5, "models": ["claude-opus-5-6"]}
+{"level": 5, "seed": "m0", "lang": "jk", "ans": 758, "got": 768, "ok": false, "err": "", "text": "ANSWER: 768", "out": 10, "inp": 889, "sec": 3.7, "models": ["claude-opus-5-6"]}
+{"level": 4, "seed": "m13", "lang": "ja", "ans": 800, "got": 818, "ok": false, "err": "", "text": "ANSWER: 818", "out": 10, "inp": 1037, "sec": 3.5, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}
+{"level": 4, "seed": "m6", "lang": "ja", "ans": 1276, "got": 1276, "ok": true, "err": "", "text": "ANSWER: 1276", "out": 11, "inp": 1016, "sec": 3.5, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}
+{"level": 3, "seed": "m3", "lang": "ja", "ans": 1401, "got": 1401, "ok": true, "err": "", "text": "ANSWER: 1401", "out": 11, "inp": 942, "sec": 4.1, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}
+{"level": 5, "seed": "m1", "lang": "jk", "ans": 1151, "got": 1151, "ok": true, "err": "", "text": "ANSWER: 1151", "out": 181, "inp": 941, "sec": 5.2, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}
+{"level": 3, "seed": "m2", "lang": "ja", "ans": 981, "got": 981, "ok": true, "err": "", "text": "ANSWER: 981", "out": 93, "inp": 965, "sec": 4.4, "models": ["claude-opus-5-6"]}
+{"level": 3, "seed": "m10", "lang": "ja", "ans": 852, "got": 852, "ok": true, "err": "", "text": "ANSWER: 852", "out": 10, "inp": 958, "sec": 4.5, "models": ["claude-opus-5-6"]}
+{"level": 3, "seed": "m13", "lang": "jk", "ans": 1039, "got": 1039, "ok": true, "err": "", "text": "ANSWER: 1039", "out": 127, "inp": 835, "sec": 5.0, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}
+{"level": 3, "seed": "m4", "lang": "ja", "ans": 1316, "got": 1251, "ok": false, "err": "", "text": "ANSWER: 1251", "out": 11, "inp": 907, "sec": 4.5, "models": ["claude-opus-5-6"]}
+{"level": 5, "seed": "m3", "lang": "jk", "ans": 1430, "got": 1036, "ok": false, "err": "", "text": "ANSWER: 1036", "out": 11, "inp": 960, "sec": 4.8, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}
+{"level": 4, "seed": "m12", "lang": "jk", "ans": 1114, "got": 1114, "ok": true, "err": "", "text": "ANSWER: 1114", "out": 112, "inp": 880, "sec": 4.7, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}
+{"level": 5, "seed": "m13", "lang": "jk", "ans": 1368, "got": 1378, "ok": false, "err": "", "text": "ANSWER: 1378", "out": 11, "inp": 919, "sec": 4.3, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}
+{"level": 5, "seed": "m9", "lang": "jk", "ans": 906, "got": 903, "ok": false, "err": "", "text": "ANSWER: 903", "out": 10, "inp": 961, "sec": 4.4, "models": ["claude-opus-5-6"]}
+{"level": 5, "seed": "m10", "lang": "jk", "ans": 1553, "got": 1586, "ok": false, "err": "", "text": "ANSWER: 1586", "out": 11, "inp": 941, "sec": 5.2, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}
+{"level": 4, "seed": "m9", "lang": "jk", "ans": 1135, "got": 1122, "ok": false, "err": "", "text": "ANSWER: 1122", "out": 11, "inp": 933, "sec": 4.2, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}
+{"level": 5, "seed": "m11", "lang": "jk", "ans": 1351, "got": 1523, "ok": false, "err": "", "text": "ANSWER: 1523", "out": 11, "inp": 920, "sec": 4.6, "models": ["claude-opus-5-6"]}
+{"level": 5, "seed": "m12", "lang": "ja", "ans": 1588, "got": 1580, "ok": false, "err": "", "text": "ANSWER: 1580", "out": 11, "inp": 1024, "sec": 9.4, "models": ["claude-haiku-5-5", "claude-opus-5-6"]}

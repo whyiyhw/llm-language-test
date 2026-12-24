@@ -1,0 +1,94 @@
+## Text 1
+
+Five yards of containers begin with these numbers: A=90, B=35, C=76, D=51, E=60.
+Carry out the following events in order.
+
+1. Move half of the containers of yard D, it being estimated going downward to a whole number, going to yard B.
+2. Move half of the containers of yard B, it being estimated going downward to a whole number, going to yard D.
+3. If yard C has more containers than yard D (an equal number is not counted), add 33 to yard B; otherwise remove 18 from yard C (without going down below 0).
+4. If yard D has more containers than yard E (an equal number is not counted), add 46 to yard C; otherwise remove 22 from yard D (without going down below 0).
+5. Move 38 containers from yard D going to yard B. If yard D has containers below 38, move all that it has.
+6. If yard D has more containers than yard E (an equal number is not counted), add 22 to yard C; otherwise remove 15 from yard D (without going down below 0).
+7. If yard D has more containers than yard B (an equal number is not counted), add 22 to yard E; otherwise remove 25 from yard D (without going down below 0).
+8. Move 39 containers from yard B going to yard E. If yard B has containers below 39, move all that it has.
+9. Put the number of yard A to be equal with the number of containers yard D which it had just before event 5 was carried out.
+10. Exchange with one another all the containers of yard A and yard B.
+11. Exchange with one another all the containers of yard B and yard D.
+12. Move half of the containers of yard E, it being estimated going downward to a whole number, going to yard A.
+
+After the last event, calculate: 7 × A + 5 × B + 3 × C + 2 × D + E (the letters are the final numbers of the yards).
+
+Finish your answer with one final line having exactly this structure: ANSWER: <number>
+
+**Ungrammatical or ambiguous phrases**
+- *ikikadiriwa kwenda chini hadi namba nzima* (steps 1, 2, 12): awkward. *Kukadiria* normally means "to estimate," though here it evidently means rounding down.
+- *idadi ya yadi A* (step 9): literally "the number of yard A." It means the container count, but the words don't say "containers."
+- *idadi ya makontena yadi D iliyokuwa nayo* (step 9): awkward relative construction. *Ambayo yadi D ilikuwa nayo* would be clearer.
+- *Badilishana* (steps 10, 11): the reciprocal form is slightly unusual as a command acting on two yards' contents. The intended meaning, a swap, is still clear.
+
+## Text 2
+
+The fee is calculated from three inputs: weight (weight in pounds), days (the number of full days of storing) and night (True or False). The rules are these:
+
+1. The base fee is 125.
+2. If weight is greater than 40000 (equal is not counted), add 75. If it is greater than 50000 (equal is not counted), add 195 instead of 75 (not both).
+3. The first 2 days are free. Each day after that costs 40, but this part of storage cannot exceed 210.
+4. If night is True, add 55, except weight if being greater than 50000 (equal is not counted), where the night fee is not charged.
+5. If the total up to here is 410 or more, remove 25.
+
+This code is supposed to follow those rules but it has errors:
+
+```python
+def fee(weight, days, night):
+    total = 125
+    if weight > 50000:
+        total += 195
+    elif weight > 40000:
+        total += 75
+    extra = days - 1
+    if extra > 0:
+        total += min(extra * 40, 210)
+    if total >= 410:
+        total -= 25
+    if night and weight <= 40000:
+        total += 55
+    return total
+```
+
+For the inputs below, in how many cases does the code return a value different from the correct fee?
+
+1. weight=40500, days=4, night=True
+2. weight=49700, days=1, night=False
+3. weight=50000, days=4, night=False
+
+Finish your answer with one final line having exactly this structure: ANSWER: <number>
+
+**Ungrammatical or ambiguous phrases**
+- *ingizo tatu*: nonstandard. The plural of *ingizo* is normally *maingizo* (*maingizo matatu*).
+- *sawa haihesabiwi*: very terse, "equal is not counted." It means that a value exactly at the threshold doesn't qualify.
+- *isipokuwa weight ikiwa kubwa kuliko 50000*: awkward word order. *Isipokuwa ikiwa weight ni kubwa kuliko 50000* would be more natural.
+- *sehemu hii ya uhifadhi*: "this part of storage." It means the storage portion of the fee, but doesn't say "fee."
+
+## Text 3
+
+One truck must do 4 jobs of sending cargo, one after another, in an order that you will choose. It starts at time 0 and never waits between jobs.
+
+- Each job has a time of doing it (minutes), a final time of finishing (minutes from time 0) and a fine for every minute of being late.
+- Lateness is measured when the job is finished. A job finished exactly with its final time is not late.
+- Changing from a job of one type going to a job of another type adds 11 minutes before the next job starts. There is no time of changing before the first job.
+- Job 2 must be done at some time before job 3.
+
+Job 1: type Y, time of work 43 minutes, final time 103, fine 3 for every minute of being late
+Job 2: type X, time of work 49 minutes, final time 93, fine 7 for every minute of being late
+Job 3: type Y, time of work 14 minutes, final time 57, fine 6 for every minute of being late
+Job 4: type Y, time of work 46 minutes, final time 123, fine 4 for every minute of being late
+
+The very smallest total of fine which is possible is which?
+
+Finish your answer with one final line having exactly this structure: ANSWER: <number>
+
+**Ungrammatical or ambiguous phrases**
+- *Kazi 2*: in form this could mean "2 jobs" or "job 2," just as *kazi 4* in the first sentence means "4 jobs." Context makes "job 2" clear.
+- *wakati fulani kabla ya*: "at some time before." It means anywhere earlier in the order, not necessarily immediately before.
+- *sawasawa na muda wake wa mwisho*: slightly awkward. It means "exactly at its deadline."
+- *Jumla ndogo kabisa ya faini inayowezekana*: *inayowezekana* ("which is possible") could grammatically modify either "total" or "fine." The intended meaning is the smallest possible total. 
